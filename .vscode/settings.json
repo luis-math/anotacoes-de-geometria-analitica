@@ -1,0 +1,14 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/c:\\Users\\Windows 10\\Documents\\GitHub\\anotacoes-de-geometria-analitica\\main.aux": true,
+        "**/c:\\Users\\Windows 10\\Documents\\GitHub\\anotacoes-de-geometria-analitica\\main.log": true,
+        "**/c:\\Users\\Windows 10\\Documents\\GitHub\\anotacoes-de-geometria-analitica\\main.gz": true,
+        "**/c:\\Users\\Windows 10\\Documents\\GitHub\\anotacoes-de-geometria-analitica\\main.out": true
+    }
+}
